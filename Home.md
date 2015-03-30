@@ -15,4 +15,14 @@ How to setup a JavaFX project in Eclipse
 5. Set JDK 8 as default JRE in Eclipse
 
 6. Install E(fx)clipse from the marketplace
+
+7. Set the path to the SceneBuilder executable under Eclipse's JavaFX properties: `/opt/JavaFXSceneBuilder2.0/JavaFXSceneBuilder2.0`  
+
+8. Create a new JavaFX project
+
+9. Create a new FXML Document 
+
+10. Right click on the FXML Document and select Open with Scenebuilder
+
+
  
